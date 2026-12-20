@@ -12,7 +12,7 @@ COST-IT is a digital-first construction commerce platform built in **Flutter** t
 
 ---
 
-## 📱 App Screenshotsd
+## 📱 App Screenshots
 
 ### 1. Onboarding, Authentication & Account Recovery
 | Onboarding & Guest Entry | Email & Phone Login | Google OAuth Sign-In (Dark) | Identity & Password Recovery |
