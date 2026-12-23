@@ -5,7 +5,7 @@
 <h1 align="center">COST-IT Mobile</h1>
 
 <p align="center">
-  <strong>🏗️ A Full-Stack E-Commerce Marketplace Built for the Construction Industry</strong>sssss
+  <strong>🏗️ A Full-Stack E-Commerce Marketplace Built for the Construction Industry</strong>ssss
 </p>
 
 COST-IT is a digital-first construction commerce platform built in **Flutter** that empowers suppliers, contractors, and individual buyers to seamlessly buy, sell, and procure construction materials, heavy machinery, tools, and professional services in one trusted ecosystem — with full **Light & Dark Mode** support.
