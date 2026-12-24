@@ -2,7 +2,8 @@
   <img src="screenshots/logo.png" alt="COST-IT Logo" width="280"/>
 </p>
 
-<h1 align="center">COST-IT Mobile</h1>
+<h1 align="center">COST-IT Mobile</h1>ssssssss
+
 
 <p align="center">
   <strong>🏗️ A Full-Stack E-Commerce Marketplace Built for the Construction Industry</strong>
