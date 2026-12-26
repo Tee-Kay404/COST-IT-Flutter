@@ -2,7 +2,7 @@
   <img src="screenshots/logo.png" alt="COST-IT Logo" width="280"/>
 </p>
 
-<h1 align="center">COST-IT Mobile</h1>sssssssss
+<h1 align="center">COST-IT Mobile</h1>sssssss
 
 
 <p align="center">
